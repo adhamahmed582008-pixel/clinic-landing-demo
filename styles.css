@@ -130,3 +130,5 @@ textarea{resize:vertical}
   .trust{gap:1.2rem}
   .hero-actions .btn{width:100%}
 }
+/* header button stays readable */
+.site-nav a.btn,.site-nav a.btn:hover{color:#fff}
